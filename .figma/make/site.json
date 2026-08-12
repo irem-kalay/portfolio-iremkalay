@@ -1,0 +1,10 @@
+{
+  "description": "Showcase İrem Kalay's skills and projects as a software engineer with a professional portfolio page that enhances visibility and attracts potential employers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

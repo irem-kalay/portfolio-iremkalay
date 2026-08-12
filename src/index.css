@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #0b0812;
+  --color-surface: #130e1e;
+  --color-surface-2: #1a1228;
+  --color-border: #2d2040;
+  --color-accent: #d08aff;
+  --color-accent-rose: #f472b6;
+  --color-accent-dim: rgba(208, 138, 255, 0.12);
+  --color-text: #f2eeff;
+  --color-muted: #7c6a9e;
+  --color-em: #ffffff;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a35 transparent;
+}
+
+body {
+  background-color: #0b0812;
+  color: #f2eeff;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
